@@ -7,7 +7,7 @@
 
 
 ## Overview
-This repository serves as a transparent, professional portfolio documenting my completion of the **FNB App Academy 2026** — *App Academy Digital Entrepreneurial Development Skills Programme*, delivered by the **University of Johannesburg (Johannesburg Business School, Centre for Entrepreneurship)** in collaboration with **Creative Space Media** and **FNB**. It houses the practical Python implementations, REST API integrations, Object-Oriented Programming (OOP) modules, and full-stack Flet application builds developed throughout the 3-month programme.
+This repository serves as a transparent, professional portfolio documenting my completion of the **FNB App Academy 2026** — *App Academy Digital Entrepreneurial Development Skills Programme*, delivered by the **University of Johannesburg (Johannesburg Business School, Centre for Entrepreneurship)** in collaboration with **Creative Space Media** and **FNB**. It houses the practical Python implementations, REST API integrations, Object-Oriented Programming (OOP) modules, and full-stack Flet application builds developed throughout the 3 months programme.
 
 
 
