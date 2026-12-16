@@ -26,7 +26,9 @@ This repository serves as a transparent, professional portfolio documenting my c
 
 
 ### Course Completion Proof
-<img width="1280" height="629" alt="fnb-course-completion" src="https://github.com/user-attachments/assets/5788598c-7056-447d-a7c5-c3935d039e1a" />
+
+
+<img width="1270" height="1363" alt="screencapture-lms-uj-ac-za-my-courses-php-2026-12-16-14_19_57" src="https://github.com/user-attachments/assets/78b5052a-52c2-4e33-adbc-0d3f67c62514" />
 
 
 ## Repository Structure
