@@ -28,8 +28,7 @@ This repository serves as a transparent, professional portfolio documenting my c
 
 
 ## Repository Structure
-
-
+```text
 FNB-App-Academy-2026-Python/
 ├── APP OF THE YEAR/
 │   └── Introduction to Python -Mobile and Web application development/
