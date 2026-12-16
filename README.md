@@ -1,5 +1,7 @@
 # FNB App Academy 2026: Python Practicals & App Development
 
+
+
 > **Academic Integrity Notice**: This repository contains completed coursework and capstone project deliverables for the FNB App Academy 2026. This work is for portfolio demonstration purposes only. Copying or plagiarism is strictly prohibited and violates academic integrity policies.
 
 
@@ -49,7 +51,7 @@ FNB-App-Academy-2026-Python/
 
 Reflection 
 
-Completing this 3-month intensive programme provided a verifiable record of technical growth, progressing from foundational Python scripting, OOP principles, and REST API CRUD operations to building full-stack interactive applications with Flet, paired with practical entrepreneurial frameworks.
+Completing this 3 months intensive programme provided a verifiable record of technical growth, progressing from foundational Python scripting, OOP principles, and REST API CRUD operations to building full-stack interactive applications with Flet, paired with practical entrepreneurial frameworks.
 
 
 
