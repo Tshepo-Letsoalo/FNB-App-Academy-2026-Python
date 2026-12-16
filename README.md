@@ -16,6 +16,8 @@ This repository serves as a transparent, professional portfolio documenting my c
 * **Issued By**: University of Johannesburg — Johannesburg Business School (Centre for Entrepreneurship) & Creative Space Media
 * **Completion Date**: 06 December 2026
 * **Certificate Number**: `72487832-01-7AS1`
+
+  
 * **Key Focus Areas**:
   * **Object-Oriented Programming (OOP)**: Class design, inheritance, and modular Python programming (`OOP.py`, `Zoo.py`)
   * **REST API Integration & Management**: Performing full CRUD operations (`GET`, `POST`, `PUT`, `DELETE`) against external endpoints and mock services (`mockapi.py`, `bookstore_api.py`)
