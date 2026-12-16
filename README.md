@@ -53,7 +53,9 @@ FNB-App-Academy-2026-Python/
 
 Reflection 
 
-Completing this 3 months intensive programme provided a verifiable record of technical growth, progressing from foundational Python scripting, OOP principles, and REST API CRUD operations to building full-stack interactive applications with Flet, paired with practical entrepreneurial frameworks.
+Completing this 3 months intensive programme provided a verifiable record of technical growth,
+progressing from foundational Python scripting, OOP principles, and REST API CRUD operations to
+building full-stack interactive applications with Flet, paired with practical entrepreneurial frameworks.
 
 
 
